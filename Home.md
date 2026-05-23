@@ -1,4 +1,4 @@
-# 🔐 Quantum Cipher 3.0
+# 🔐 Quantum Cipher 3.1
 
 A futuristic cyberpunk encryption interface built with HTML, CSS and JavaScript.
 
