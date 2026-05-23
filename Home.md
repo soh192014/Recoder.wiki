@@ -35,7 +35,7 @@ VCZZM987
 
 # 🚀 Live Demo
 
-👉 https://soh192014.github.io/recoder/
+👉 https://soh192014.github.io/Recoder/
 
 ---
 
@@ -101,7 +101,7 @@ QuantumCipher/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/soh192014/recoder.git
+git clone https://github.com/soh192014/Recoder.git
 ```
 
 ---
